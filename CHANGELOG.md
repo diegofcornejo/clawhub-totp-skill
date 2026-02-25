@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.2 (2026-02-25)
+
+### Changed
+- QR code output switched from ASCII string to PNG image (`qr.png`) for easy sharing in chat
+- Agent instructed to delete `qr.png` immediately after sending it to the user
+
+### Security
+- QR image containing the TOTP secret is ephemeral and must not persist on disk
+
 ## 1.0.0 (2026-02-25)
 
 ### Added
